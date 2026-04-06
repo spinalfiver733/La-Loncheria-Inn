@@ -1,0 +1,43 @@
+Tengo un proyecto React (Vite) de un menú de restaurante llamado La Lonchera Inn.
+Actualmente los platillos tienen imágenes placeholder de placehold.co.
+Quiero reemplazarlas con imágenes reales generadas con nano banana (o el generador de imágenes que uses).
+
+PLATILLOS QUE NECESITAN IMAGEN:
+1. Sopa María Sabina — caldo de champiñones con calabacitas, chayotes y elotitos
+2. Sopa de Verduras — verduras de temporada
+3. Spaguetti al Pomodoro — pasta con salsa pomodoro, crema y queso fresco
+4. Arroz Rojo a la Jardinera
+5. Pechuga de Pollo o Bistec de Res — a la plancha / encebollado / a la mexicana
+6. Chile Relleno de Picadillo — relleno de carne Angus, en caldillo de jitomate con papitas
+7. Milanesa Luau — milanesa de pollo rellena de zanahoria y queso crema philadelphia
+8. Milanesa de Res o de Pollo — con papas a la francesa y ensalada verde con aguacate
+9. Brontoburgesa La Lonchera Inn — hamburguesa de Sirloin con queso americano, lechuga, jitomate, cebolla morada, guacamole
+
+INSTRUCCIONES:
+
+1. Genera cada imagen con dimensiones 600x300 px, estilo fotografía de comida apetitosa,
+   fondo oscuro/neutro, buena iluminación.
+
+2. Guarda todas las imágenes en la carpeta: public/images/ con estos nombres exactos:
+   - sopa-maria-sabina.jpg
+   - sopa-verduras.jpg
+   - spaguetti-pomodoro.jpg
+   - arroz-rojo-jardinera.jpg
+   - pechuga-bistec.jpg
+   - chile-relleno.jpg
+   - milanesa-luau.jpg
+   - milanesa-res-pollo.jpg
+   - brontoburgesa.jpg
+
+3. Luego modifica el archivo src/data/menuData.js reemplazando cada URL de placehold.co
+   por la ruta local correspondiente. Las rutas deben quedar así (Vite sirve public/ como raíz):
+
+   image: '/images/sopa-maria-sabina.jpg'
+   image: '/images/sopa-verduras.jpg'
+   image: '/images/spaguetti-pomodoro.jpg'
+   image: '/images/arroz-rojo-jardinera.jpg'
+   image: '/images/pechuga-bistec.jpg'
+   image: '/images/chile-relleno.jpg'
+   image: '/images/milanesa-luau.jpg'
+   image: '/images/milanesa-res-pollo.jpg'
+   image: '/images/brontoburgesa.jpg'
