@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { dailyMenu, initialOrder } from './data/menuData'
 import { Header } from './components/Header'
 import { MenuSection } from './components/MenuSection'
+import { ChatBot } from './components/ChatBot'
 
 function App() {
   const [order, setOrder] = useState(initialOrder)
@@ -114,6 +115,7 @@ function App() {
         </div>
       </div>
 
+      <ChatBot />
     </div>
   )
 }
